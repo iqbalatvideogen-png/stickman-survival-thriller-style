@@ -1,0 +1,9 @@
+[
+  {"id": "hook", "beat": "B01", "start": 0.0, "end": 2.4, "visual": "corridor lights go out toward camera, lone guard in last pool", "camera": "locked", "text_on_screen": "THE MALL CLOSED AT 10. / YOU'RE STILL INSIDE.", "sfx": "drone from frame 1, light clunks, sub hit", "style_skill": "stickman-survival-thriller-style"},
+  {"id": "guard", "beat": "B02", "start": 2.4, "end": 5.0, "visual": "flashlight cone sweeps the corridor", "camera": "slow push 3%", "text_on_screen": "", "sfx": "flashlight click, footsteps", "style_skill": "stickman-survival-thriller-style"},
+  {"id": "rule1", "beat": "B03", "start": 5.0, "end": 7.6, "visual": "rule card over dimmed scene", "camera": "locked", "text_on_screen": "RULE 1 / ...", "sfx": "sub hit", "style_skill": "stickman-survival-thriller-style"},
+  {"id": "mannequins", "beat": "B04", "start": 7.6, "end": 10.2, "visual": "three mannequins; the third turns its head", "camera": "locked", "text_on_screen": "", "sfx": "plastic creak", "style_skill": "stickman-survival-thriller-style"},
+  {"id": "eyes", "beat": "B05", "start": 10.2, "end": 12.4, "visual": "eyes in the dark ECU", "camera": "locked, 2-frame jolt", "text_on_screen": "", "sfx": "reverse swell, silence", "style_skill": "stickman-survival-thriller-style"},
+  {"id": "rule2", "beat": "B06", "start": 12.4, "end": 15.0, "visual": "rule card", "camera": "locked", "text_on_screen": "RULE 2 / ...", "sfx": "sub hit", "style_skill": "stickman-survival-thriller-style"},
+  {"id": "music", "beat": "B07", "start": 15.0, "end": 17.4, "visual": "speaker plays, guard hides behind planter, fade to black", "camera": "locked", "text_on_screen": "", "sfx": "distant music box", "style_skill": "stickman-survival-thriller-style"}
+]

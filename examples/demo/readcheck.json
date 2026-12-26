@@ -1,0 +1,26 @@
+{
+  "scene": "skills/stickman-survival-thriller-style/examples/demo/demo.html",
+  "passed": true,
+  "aspects": {
+    "16:9": {
+      "passed": true,
+      "duration": 41.6,
+      "samples": [
+        2.08,
+        6.24,
+        10.4,
+        14.56,
+        18.72,
+        22.88,
+        27.04,
+        31.2,
+        35.36,
+        39.52
+      ],
+      "text_boxes_checked": 11,
+      "min_pixel_std": 5.92,
+      "max_motion": 34.872,
+      "issues": []
+    }
+  }
+}
